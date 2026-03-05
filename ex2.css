@@ -1,0 +1,21 @@
+.container {
+    display: block;
+    text-align: center;
+}
+
+.produto {
+    width: 200px;         /* Largura Fixa */
+    height: 100px;        /* Altura Fixa */
+    border: 5px solid #333; /* Borda visível */
+    padding: 20px;        /* Espaçamento Interno */
+    margin: 20px auto;    /* Margem externa e Centralização */
+}
+
+.p1 { background-color: #ffadad; }
+.p2 { background-color: #ffd6a5; }
+.p3 { background-color: #fdffb6; }
+
+/* RESPOSTA:
+Margin é o espaço FORA da borda (afasta um elemento do outro).
+Padding é o espaço DENTRO da borda (afasta o conteúdo da borda do próprio elemento).
+*/

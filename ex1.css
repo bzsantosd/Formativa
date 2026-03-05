@@ -1,0 +1,23 @@
+/* Seletor de Elemento */
+h1 { color: #2c3e50; }
+h2 { color: #e67e22; }
+p { color: #7f8c8d; line-height: 1.6; }
+
+/* Seletor de Classe */
+.destaque {
+    background-color: #f1c40f;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Seletor de ID */
+#subtitulo-especifico {
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+/* EXPLICAÇÃO DE PRIORIDADE:
+O seletor de ID (#) possui a maior prioridade (especificidade), seguido pela Classe (.), 
+e por último o Elemento. Isso ocorre porque o ID é um identificador único, 
+enquanto elementos são genéricos.
+*/
